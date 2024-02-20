@@ -56,3 +56,11 @@
         System.out.println(box1.width);
     }
 }
+
+Output
+
+0.0
+
+As we can see in the above program we called Box(int num) constructor during object creation using only box number. By using this() statement inside it, the default constructor(Box()) is implicitly called from it which will initialize the dimension of Box with 0. 
+
+Note : The constructor calling should be first statement in the constructor body.
