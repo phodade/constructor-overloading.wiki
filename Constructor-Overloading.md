@@ -64,3 +64,7 @@ Output
 As we can see in the above program we called Box(int num) constructor during object creation using only box number. By using this() statement inside it, the default constructor(Box()) is implicitly called from it which will initialize the dimension of Box with 0. 
 
 Note : The constructor calling should be first statement in the constructor body.
+
+## When do we need Constructor Overloading?
+
+Sometimes there is a need of initializing an object in different ways. This can be done using constructor overloading.
